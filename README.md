@@ -10,32 +10,45 @@ It compares IaaS, PaaS, SaaS, and On-Premise solutions while providing cost anal
 
 ---
 
-## 👨‍💻 Project Information
+## 👨‍💻 1. Project Information
 
-| Field             | Details                   |
-| ----------------- | ------------------------- |
-| Student Name      | Shivam .                  |
-| Roll Number       | 2500320101077             |
-| Personal Variant  | 77                        |
-| Section           | CSE-32                    |
-| Hackathon         | ABES Cloud Hackathon 2026 |
-| Problem Statement | Problem 2 – CloudWise     |
-| Project Type      | Individual Project        |
+| Field | Details |
+|---|---|
+| Student Name | Shivam |
+| Roll Number | 2500320101077 |
+| Personal Variant | 77 |
+| Section | CSE-32 |
+| College | ABES Engineering College |
+| Department | Computer Science and Engineering |
+| Hackathon | ABES Cloud Hackathon 2026 |
+| Problem Statement | Problem 2 – CloudWise |
+| Project Type | Individual Project |
 
-## 🌐 Live Deployment
+## 🌐 2. Live Deployment and Repository
 
 **Live Application:**
-[https://cloud-delta-sepia.vercel.app](https://cloud-delta-sepia.vercel.app)
 
-**Official Health Endpoint:**
-[https://cloud-delta-sepia.vercel.app/health](https://cloud-delta-sepia.vercel.app/health)
+https://cloud-delta-sepia.vercel.app
 
 **GitHub Repository:**
-[https://github.com/Shivam83404/cloud](https://github.com/Shivam83404/cloud)
+
+https://github.com/Shivam83404/cloud
+
+**Official Health Endpoint:**
+
+https://cloud-delta-sepia.vercel.app/health
+
+**Demo Video:**
+
+[▶ Watch CloudWise Dashboard Demo](https://drive.google.com/file/d/1AzFFrPuyzdze4Opwl9TZ6uWDsTJLPeV7/view?usp=drivesdk)
+
+**Architecture Diagram (PDF):**
+
+[📄 View CloudWise System Architecture](https://drive.google.com/file/d/1kdkVVUo2brL4F9NXbXsVHLVOp91T3-bm/view?usp=drivesdk)
 
 ---
 
-## 🚀 Key Features
+## 🚀 3. Key Features
 
 ### 1. Workload Analysis
 
@@ -111,56 +124,56 @@ Displays separate estimated costs for:
 
 ---
 
-## 🛠️ Technology Stack
+## 🛠️ 4. Technology Stack
 
-| Technology     | Purpose                 |
-| -------------- | ----------------------- |
+| Technology | Purpose |
+|---|---|
 | Next.js 16.5.3 | Frontend and API routes |
-| React.js       | User interface          |
-| JavaScript     | Application logic       |
-| CSS            | Styling                 |
-| Supabase       | Cloud database          |
-| PostgreSQL     | Scenario data storage   |
-| Lucide React   | Icons                   |
-| Vercel         | Hosting and deployment  |
-| Git            | Version control         |
-| GitHub         | Source code repository  |
+| React.js | User interface |
+| JavaScript | Application logic |
+| CSS | Styling |
+| Supabase | Cloud database |
+| PostgreSQL | Scenario data storage |
+| Lucide React | Icons |
+| Vercel | Hosting and deployment |
+| Git | Version control |
+| GitHub | Source code repository |
 
 ---
 
-## ☁️ Cloud Pricing Configuration
+## ☁️ 5. Cloud Pricing Configuration
 
 CloudWise uses the fictional ABES Hackathon rate card for infrastructure cost estimation.
 
 ### IaaS Configuration
 
-| Instance | vCPU |   RAM |  Capacity |    Price |
-| -------- | ---: | ----: | --------: | -------: |
-| Small    |    2 |  4 GB | 100 req/s |  ₹4/hour |
-| Medium   |    4 |  8 GB | 200 req/s |  ₹8/hour |
-| Large    |    8 | 16 GB | 400 req/s | ₹16/hour |
+| Instance | vCPU | RAM | Capacity | Price |
+|---|---:|---:|---:|---:|
+| Small | 2 | 4 GB | 100 req/s | ₹4/hour |
+| Medium | 4 | 8 GB | 200 req/s | ₹8/hour |
+| Large | 8 | 16 GB | 400 req/s | ₹16/hour |
 
 **Reserved IaaS:** 40% discount on the applicable IaaS hourly rate, billed for all 720 hours per month.
 
 ### Other Cloud Services
 
-| Service                | Configuration          |      Price |
-| ---------------------- | ---------------------- | ---------: |
-| PaaS                   | 150 req/s per instance |    ₹6/hour |
-| SaaS                   | Per user               | ₹150/month |
-| Storage                | Per GB                 |   ₹2/month |
-| Data Transfer          | Per GB                 |         ₹5 |
-| On-Premise Server      | One-time cost          |  ₹2,40,000 |
-| On-Premise Maintenance | Monthly                |     ₹3,000 |
+| Service | Configuration | Price |
+|---|---|---:|
+| PaaS | 150 req/s per instance | ₹6/hour |
+| SaaS | Per user | ₹150/month |
+| Storage | Per GB | ₹2/month |
+| Data Transfer | Per GB | ₹5 |
+| On-Premise Server | One-time cost | ₹2,40,000 |
+| On-Premise Maintenance | Monthly | ₹3,000 |
 
 ### System Configuration
 
-| Parameter               |     Value |
-| ----------------------- | --------: |
-| Target Utilisation      |       70% |
-| Minimum Instances       |         1 |
-| Scale-Up Delay          |    1 hour |
-| Monthly Billing Hours   |       720 |
+| Parameter | Value |
+|---|---:|
+| Target Utilisation | 70% |
+| Minimum Instances | 1 |
+| Scale-Up Delay | 1 hour |
+| Monthly Billing Hours | 720 |
 | On-Premise Amortisation | 36 months |
 
 ### Instance Calculation
@@ -183,7 +196,7 @@ All prices and parameters represent the fictional ABES Hackathon rate card and a
 
 ---
 
-## 📁 Project Structure
+## 📁 6. Project Structure
 
 ```text
 cloudwise/
@@ -206,14 +219,15 @@ cloudwise/
 │   │   ├── scenarios/
 │   │   ├── scenario/
 │   │   │   └── [id]/
-│   │   └── page.js
+│   │   ├── how-we-decide/
+│   │   ├── layout.js
+│   │   ├── page.js
+│   │   └── globals.css
 │   │
-│   ├── lib/
-│   │   ├── calculator.js
-│   │   ├── config.js
-│   │   └── supabase.js
-│   │
-│   └── ...
+│   └── lib/
+│       ├── calculator.js
+│       ├── config.js
+│       └── supabase.js
 │
 ├── public/
 ├── .env.example
@@ -225,26 +239,33 @@ cloudwise/
 
 ---
 
-## ⚙️ Installation and Setup
+## ⚙️ 7. Installation and Setup
 
-### 1. Clone the Repository
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+- Visual Studio Code
+
+### Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/Shivam83404/cloud.git
 cd cloud
 ```
 
-### 2. Install Dependencies
+### Step 2: Install Dependencies
 
 ```bash
 npm install
 ```
 
-### 3. Configure Environment Variables
+### Step 3: Configure Environment Variables
 
 Create a `.env.local` file in the project root directory.
 
-Add the following variables:
+Add the following Supabase credentials:
 
 ```env
 NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url
@@ -255,9 +276,7 @@ Replace the placeholder values with your actual Supabase project credentials.
 
 **Important:** Never upload `.env.local` or private credentials to GitHub.
 
-A `.env.example` file should contain only variable names and empty placeholder values.
-
-### 4. Run the Development Server
+### Step 4: Run the Development Server
 
 ```bash
 npm run dev
@@ -269,7 +288,7 @@ Open the application:
 http://localhost:3000
 ```
 
-### 5. Create a Production Build
+### Step 5: Create a Production Build
 
 ```bash
 npm run build
@@ -277,7 +296,22 @@ npm run build
 
 ---
 
-## 🗄️ Database
+## 🔐 8. Environment Variables
+
+The `.env.example` file contains only environment variable names and empty values.
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=
+```
+
+Actual credentials must be configured separately in `.env.local` and Vercel environment settings.
+
+No secret values should be committed to the public repository.
+
+---
+
+## 🗄️ 9. Database
 
 CloudWise uses Supabase PostgreSQL to store saved workload scenarios.
 
@@ -295,19 +329,19 @@ Each saved scenario has a unique ID that can be used to open its individual page
 
 ---
 
-## 🔌 API Documentation
+## 🔌 10. API Documentation
 
 CloudWise provides REST API endpoints for workload estimation, scenario management, and health monitoring.
 
 ### API Endpoints
 
-| Method | Endpoint         | Description                                   |
-| ------ | ---------------- | --------------------------------------------- |
-| POST   | `/api/estimate`  | Calculates workload recommendations and costs |
-| GET    | `/api/scenarios` | Retrieves saved scenarios                     |
-| POST   | `/api/scenarios` | Saves a new workload scenario                 |
-| GET    | `/api/health`    | Checks backend API health                     |
-| GET    | `/health`        | Official hackathon health verification        |
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/estimate` | Calculates workload recommendations and costs |
+| GET | `/api/scenarios` | Retrieves saved scenarios |
+| POST | `/api/scenarios` | Saves a new workload scenario |
+| GET | `/api/health` | Checks backend API health |
+| GET | `/health` | Official hackathon health verification |
 
 ### 1. Estimate API
 
@@ -389,7 +423,7 @@ https://cloud-delta-sepia.vercel.app/health
 
 The endpoint returns project health and identification information required for hackathon verification.
 
-Example response:
+**Example Response:**
 
 ```json
 {
@@ -422,15 +456,17 @@ Saves a new workload scenario to the Supabase database.
 
 ---
 
-## 🏗️ Application Architecture
+## 🏗️ 11. Application Architecture
 
 CloudWise follows a modular Next.js application architecture.
 
 ### System Architecture Diagram
 
-The complete system architecture diagram, including frontend, backend, decision engine, database, deployment workflow, communication flow and cloud service selection rationale, is maintained as a separate project document.
+The system architecture diagram includes the frontend, backend, decision engine, database, deployment workflow, communication flow, and cloud service selection rationale.
 
-**Architecture diagram:** To be added after the final PNG/PDF export.
+**Architecture Diagram (PDF):**
+
+[📄 View CloudWise System Architecture](https://drive.google.com/file/d/1kdkVVUo2brL4F9NXbXsVHLVOp91T3-bm/view?usp=drivesdk)
 
 ### Frontend Architecture
 
@@ -478,36 +514,36 @@ Saved Scenarios
 
 ```text
 Developer
-    |
-    v
+  |
+  v
 Git Repository
-    |
-    v
+  |
+  v
 GitHub Repository
-    |
-    v
+  |
+  v
 Vercel Deployment
-    |
-    v
+  |
+  v
 Production Next.js Application
-    |
-    +------> Frontend
-    |
-    +------> API Routes
-    |
-    +------> Supabase PostgreSQL
+  |
+  +------> Frontend
+  |
+  +------> API Routes
+  |
+  +------> Supabase PostgreSQL
 ```
 
 ---
 
-## ☁️ Cloud Service Selection – Why These Services?
+## ☁️ 12. Cloud Service Selection – Why These Services?
 
 ### Vercel
 
 - Hosts the Next.js frontend and API routes.
 - Supports serverless deployment.
 - Provides GitHub integration.
-- Suitable for free-tier student deployment.
+- Suitable for student project deployment.
 
 ### Next.js
 
@@ -521,7 +557,7 @@ Production Next.js Application
 - Managed relational database.
 - Persistent scenario storage.
 - Structured data management.
-- Free-tier suitable for student hackathon development.
+- Provides database functionality for the application.
 
 ### GitHub
 
@@ -538,7 +574,7 @@ Production Next.js Application
 
 ---
 
-## 🌐 Deployment
+## 🌐 13. Deployment
 
 CloudWise is deployed using Vercel with Supabase as its database service.
 
@@ -554,19 +590,19 @@ CloudWise is deployed using Vercel with Supabase as its database service.
 
 **Application:**
 
-[https://cloud-delta-sepia.vercel.app](https://cloud-delta-sepia.vercel.app)
+https://cloud-delta-sepia.vercel.app
 
 **GitHub:**
 
-[https://github.com/Shivam83404/cloud](https://github.com/Shivam83404/cloud)
+https://github.com/Shivam83404/cloud
 
 **Health Verification:**
 
-[https://cloud-delta-sepia.vercel.app/health](https://cloud-delta-sepia.vercel.app/health)
+https://cloud-delta-sepia.vercel.app/health
 
 ---
 
-## 💰 Cost and Deployment Considerations
+## 💰 14. Cost and Zero-Cost Deployment Considerations
 
 CloudWise is designed as a cloud decision-support application using student-friendly hosting and database services.
 
@@ -574,13 +610,34 @@ CloudWise is designed as a cloud decision-support application using student-frie
 - Supabase is used for persistent scenario storage.
 - GitHub is used for source code management.
 - Environment variables are used for application configuration.
-- The project uses the applicable free-tier services and limits.
+- The project uses applicable free-tier services and limits.
 
 CloudWise estimates infrastructure costs using the fictional ABES rate card. It does not directly provision or manage infrastructure on external cloud providers.
 
+Actual hosting and database costs depend on platform usage, selected plans, and free-tier limits. Free-tier availability does not guarantee zero cost if usage limits are exceeded.
+
 ---
 
-## 🎯 Project Objective
+## 📈 15. Scalability – 800 Concurrent Users
+
+CloudWise is designed with scalability considerations in mind.
+
+The application separates frontend functionality, backend API routes, workload calculations, and database operations.
+
+Potential scalability measures include:
+
+- Efficient API request handling.
+- Database query optimisation.
+- Caching frequently accessed information where appropriate.
+- Performance monitoring.
+- Suitable hosting and database capacity.
+- Rate limiting and access controls.
+
+The project uses 800 concurrent users as a scalability design target. Actual support for 800 concurrent users must be verified through load testing and performance monitoring. This target should not be treated as a tested result unless testing has been completed.
+
+---
+
+## 🎯 16. Project Objective
 
 The primary objective of CloudWise is to simplify cloud adoption decisions by helping users understand infrastructure requirements, compare cloud service models, estimate costs, and analyse scaling behaviour.
 
@@ -588,26 +645,27 @@ It aims to make cloud planning more understandable, transparent, and cost-effect
 
 ---
 
-## 🤖 AI Tools Declaration
+## 🤖 17. AI Tools Declaration
 
-AI-assisted tools may be used for learning, debugging, documentation and development assistance.
+AI-assisted tools were used for learning, debugging, documentation, and development assistance.
 
-All project features, implementation decisions and submitted work should be reviewed and understood by the developer. The actual tools used should be declared accurately in the hackathon submission.
+All project features, implementation decisions, and submitted work should be reviewed and understood by the developer. The actual tools used should be declared accurately in the hackathon submission.
 
 ---
 
-## 👨‍💻 Individual Work Declaration
+## 👨‍💻 18. Individual Work Declaration
 
 This project is submitted as an individual academic hackathon project.
 
-**Developer:** Shivam Prajapati
+**Developer:** Shivam
+
 **Roll Number:** 2500320101077
 
-The submitted implementation and contributions are the developer's own work. Any external libraries, frameworks and development assistance are acknowledged through the project documentation and dependencies.
+The submitted implementation and contributions are the developer's own work. External libraries, frameworks, and development assistance are acknowledged through the project documentation and dependencies.
 
 ---
 
-## 🏆 Developed For
+## 🏆 19. Developed For
 
 **ABES Cloud Hackathon 2026**
 
